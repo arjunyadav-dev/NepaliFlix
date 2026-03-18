@@ -77,6 +77,9 @@ Contributions, suggestions, and improvements are welcome.
 ## ⚖️ Content & Copyright Notice
 
 Please ensure all published movies and media links comply with copyright laws, content ownership, and local regulations.
+## ⭐ Support
+
+If you like this project, please star this repository and share NepaliFlix.
 
 # NepaliFlix
 Watch Nepali movie free 
